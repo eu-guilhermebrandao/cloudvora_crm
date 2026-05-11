@@ -1,0 +1,43 @@
+# dependencies
+cloudvora-crm/node_modules
+cloudvora-crm/.pnp
+cloudvora-crm/.pnp.*
+cloudvora-crm/.yarn/*
+!cloudvora-crm/.yarn/patches
+!cloudvora-crm/.yarn/plugins
+!cloudvora-crm/.yarn/releases
+!cloudvora-crm/.yarn/versions
+
+# testing
+cloudvora-crm/coverage
+
+# next.js
+cloudvora-crm/.next/
+cloudvora-crm/out/
+
+# production
+cloudvora-crm/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (never commit secrets)
+cloudvora-crm/.env
+cloudvora-crm/.env.local
+cloudvora-crm/.env.development.local
+cloudvora-crm/.env.test.local
+cloudvora-crm/.env.production.local
+
+# vercel
+cloudvora-crm/.vercel
+
+# typescript
+cloudvora-crm/*.tsbuildinfo
+cloudvora-crm/next-env.d.ts
